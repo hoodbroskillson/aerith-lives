@@ -1,0 +1,11 @@
+cache/
+__pycache__/
+*.pkl
+# never commit discs, Sony BIOS files or anything built from them
+*.cue
+*.iso
+*.img
+*.mcd
+*.bin
+!openbios.bin
+!aerith-lives.bin
